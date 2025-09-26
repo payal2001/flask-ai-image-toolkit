@@ -1,0 +1,63 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: #343a40;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 20px;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+}
+
+.sidebar a:hover {
+    background: #495057;
+}
+
+/* Content Styling */
+.content {
+    margin-left: 260px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Card Styling */
+.card {
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+    background: white;
+}
+
+/* Form Styling */
+.form-control {
+    border-radius: 5px;
+    padding: 10px;
+}
+
+/* Button Styling */
+.btn-animated {
+    transition: transform 0.2s ease-in-out;
+}
+
+.btn-animated:hover {
+    transform: scale(1.05);
+}
